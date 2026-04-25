@@ -1,0 +1,9 @@
+# Compiled Java class files
+*.class
+
+# IDE ve işletim sistemi gereksiz dosyaları (Mac/Windows için)
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
